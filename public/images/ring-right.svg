@@ -1,0 +1,9 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="727" height="727" viewBox="0 0 727 727" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path id="Subtract" d="M363.5 0C564.255 0 727 162.745 727 363.5C727 564.255 564.255 727 363.5 727C162.745 727 0 564.255 0 363.5C0 162.745 162.745 0 363.5 0ZM364 64C198.315 64 64 198.315 64 364C64 529.685 198.315 664 364 664C529.685 664 664 529.685 664 364C664 198.315 529.685 64 364 64Z" fill="url(#paint0_radial_0_8)"/>
+<defs>
+<radialGradient id="paint0_radial_0_8" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(28.5 -5.0154e-06) rotate(43.6553) scale(527.293)">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</radialGradient>
+</defs>
+</svg>
